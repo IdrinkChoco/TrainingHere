@@ -7,4 +7,6 @@ Journal to know more about github
 Ini hari kedua belajar git
 Sekarang kita ada di brach biodata nih
 
-Ini Versi 1
+
+Ini Versi 1 dan 2 yang di fix
+
