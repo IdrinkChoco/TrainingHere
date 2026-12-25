@@ -5,3 +5,4 @@ Journal to know more about github
 
 # Day 2 Here
 Ini hari kedua belajar git
+Sekarang kita ada di brach biodata nih
